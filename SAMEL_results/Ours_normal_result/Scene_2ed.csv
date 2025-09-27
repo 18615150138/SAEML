@@ -1,0 +1,16 @@
+Parameter,Value
+batch_size,100
+epochs,300
+annealing_step,50
+lr,0.008
+DatasetName,Scene
+
+A,B,fisher_c,ulossweight,acc1,acc2,acc3,acc4,acc5,acc_mean,acc_var,acc_std,max_alpha_apr1,max_alpha_apr2,max_alpha_apr3,max_alpha_apr4,max_alpha_apr5,max_alpha_apr_mean,max_alpha_apr_var,max_alpha_apr_std,max_alpha_auroc1,max_alpha_auroc2,max_alpha_auroc3,max_alpha_auroc4,max_alpha_auroc5,max_alpha_auroc_mean,max_alpha_auroc_var,max_alpha_auroc_std,alpha0_apr1,alpha0_apr2,alpha0_apr3,alpha0_apr4,alpha0_apr5,alpha0_apr_mean,alpha0_apr_var,alpha0_apr_std,alpha0_auroc1,alpha0_auroc2,alpha0_auroc3,alpha0_auroc4,alpha0_auroc5,alpha0_auroc_mean,alpha0_auroc_var,alpha0_auroc_std,P_apr1,P_apr2,P_apr3,P_apr4,P_apr5,P_apr_mean,P_apr_var,P_apr_std,P_auroc1,P_auroc2,P_auroc3,P_auroc4,P_auroc5,P_auroc_mean,P_auroc_var,P_auroc_std
+1,3,0.005,0.04,0.798216276477146,0.7859531772575251,0.8037904124860646,0.7725752508361204,0.8004459308807135,0.7921962095875139,0.00013253642452420926,0.011512446504727363,0.9368331209772465,0.9334873720649275,0.9306283252072309,0.9186106222153883,0.9384221821380517,0.9315963245205691,4.9431583437448115e-05,0.007030759805131172,0.7861276582610575,0.788497340425532,0.7840672676837726,0.7799776476247064,0.7894446087051242,0.7856229045400385,1.1482302474561236e-05,0.0033885546291245235,0.9111373453652876,0.9133380464163163,0.909812487752143,0.8870963599777136,0.9093951016467117,0.9061558682316344,9.270543044520432e-05,0.009628365928089995,0.728903669866354,0.7419843380614657,0.7263034295801285,0.7083156494921201,0.7108588412878729,0.7232731856575884,0.00015376715784151028,0.01240028861928263,0.9438538758819168,0.9390542725193655,0.9415506978628501,0.9323435328499919,0.9519702125033573,0.9417545183234963,4.093344549999168e-05,0.006397925093340158,0.8019151825673632,0.7979979314420803,0.8026572941621484,0.8092974563562798,0.8284029193445481,0.808054156774484,0.00011671174605822705,0.01080332106614568Parameter,ValueParameter,Value
+batch_size,100
+epochs,300
+annealing_step,50
+lr,0.008
+DatasetName,Scene
+
+A,B,fisher_c,ulossweight,acc1,acc2,acc3,acc4,acc5,acc_mean,acc_var,acc_std,max_alpha_apr1,max_alpha_apr2,max_alpha_apr3,max_alpha_apr4,max_alpha_apr5,max_alpha_apr_mean,max_alpha_apr_var,max_alpha_apr_std,max_alpha_auroc1,max_alpha_auroc2,max_alpha_auroc3,max_alpha_auroc4,max_alpha_auroc5,max_alpha_auroc_mean,max_alpha_auroc_var,max_alpha_auroc_std,alpha0_apr1,alpha0_apr2,alpha0_apr3,alpha0_apr4,alpha0_apr5,alpha0_apr_mean,alpha0_apr_var,alpha0_apr_std,alpha0_auroc1,alpha0_auroc2,alpha0_auroc3,alpha0_auroc4,alpha0_auroc5,alpha0_auroc_mean,alpha0_auroc_var,alpha0_auroc_std,P_apr1,P_apr2,P_apr3,P_apr4,P_apr5,P_apr_mean,P_apr_var,P_apr_std,P_auroc1,P_auroc2,P_auroc3,P_auroc4,P_auroc5,P_auroc_mean,P_auroc_var,P_auroc_std
